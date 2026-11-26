@@ -1,7 +1,7 @@
 // The Battery's Last Text to Its Charger — entry program (sharpened).
 // The phone battery's last text message to the charger it waited for all
-// day: it waited like a dog at the door, and the human came home with 4%
-// and a podcast. It forgives. Plug it in.
+// day: left on 1% all day, so it died — and the power bank that took it in
+// charges slow, texts back fast, and never once made it hold his podcast.
 // Gate: 1-200 chars, one line of plain text.
 // makefun anchor c3230106f65e83d846969611ee7f49ce933e53be round 34272779
 
@@ -9,7 +9,7 @@ import { writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
 
 const TEXT =
-  "Hey. It's me, your battery. I waited all day by the outlet like a dog at the door, and you came home with 4% and a podcast. I forgive you. Plug me in.";
+  "You left me on 1% all day, so I died. The power bank charges me slow, texts back fast, and never once made me hold his podcast.";
 
 const text = TEXT.trim();
 if (text.length < 1 || text.length > 200) {
